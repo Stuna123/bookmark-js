@@ -1,0 +1,52 @@
+# Bookmark Manager
+
+Un projet simple et efficace permettant de gérer vos liens favoris grâce à une interface claire et dynamique.
+
+## 🚀 Fonctionnalités
+
+* Ajouter un bookmark : saisissez le lien, le titre, et choisissez une catégorie (YouTube, Netflix, Prime, Crunchyroll, Other).
+* Modifier un bookmark : mettez à jour un lien ou un titre déjà enregistré.
+* Supprimer un bookmark : retirez un élément de la liste.
+* Recherche en temps réel : filtrez vos bookmarks par mots-clés.
+* Filtrage par catégories : affichage selon plateforme.
+* Bouton d'accès rapide : ouvrir directement le lien enregistré.
+* Recherche YouTube : un clic pour rechercher le titre du bookmark sur YouTube.
+
+## 🛠️ Technologies utilisées
+
+* HTML5
+* CSS3
+* JavaScript (Vanilla)
+* Firebase (Firestore) pour la gestion de la base de données en temps réel
+
+## 📂 Structure du projet
+
+* `index.html` – Interface principale
+* `style.css` – Style du projet
+* `app.js` – Logique complète : CRUD, recherche, filtres, interaction UI
+* `firebase-config.js` – Configuration Firebase
+
+## 📡 Base de données
+
+La base Firebase permet :
+
+* d'ajouter des éléments,
+* de modifier ou supprimer (CRUD),
+* de récupérer en direct les mises à jour.
+
+## 📦 Installation
+
+1. Clonez le repository
+2. Ajoutez votre configuration Firebase dans le fichier `firebase-config.js`
+3. Ouvrez `index.html` dans votre navigateur
+
+## 🔐 Sécurité
+
+Si vous publiez ce projet :
+
+* Gardez vos règles Firestore sécurisées
+* Ne stockez aucune clé sensible côté client
+
+## 📄 Licence
+
+Projet libre d'utilisation pour l'apprentissage et la démonstration.

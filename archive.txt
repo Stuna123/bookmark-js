@@ -1,0 +1,2042 @@
+Dans la video 1 et 2, nous allons nous occuper de HTML & CSS
+
+Video 1 : Template Structure HTML 
+    
+        Etape 1 :
+            <body>
+                <main>
+                    <div class="outer-wrap">
+                        <div class="inner-wrap">
+                            <section class="heading">
+                            </section>
+
+                            <section class="create">
+                            </section>
+                            
+                            <section class="bookmark">
+                            </section>
+                        </div>
+                    </div>
+                </main>
+
+                <script type="module" src="script.js"></script>
+            </body>
+
+        Etape 2 : 
+            2.1 section 1 : heading
+
+                <section class="heading">
+                    <p class="title">Bookmark Manager</p>
+                    <p class="subtitle">Your Custom Bookmark Manager</p>
+                </section>
+            
+            2.2 section 2 : create
+
+                <section class="create">
+                    <form class="add">
+                        <input type="text">
+                        <input type="text">
+                        <select name="category">
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                        </select>
+                        <input type="submit" value="Bookmark">
+                    </form>
+                </section>
+                
+            2.3 section 3 : bookmark
+            
+                <section class="bookmark">
+                    <div class="category-list">
+                        <span class="active">All</span>
+                        <span>YouTube</span>
+                        <span>Netflix</span>
+                        <span>Prime</span>
+                        <span>Other</span>
+                    </div>
+                    <div class="cards">
+                        <div class="card">
+                            <p class="title"></p>
+                            <div class="sub-information">
+                                <p>
+                                    <span class="category"></span>
+                                </p>
+                                <a href=""></a>
+                                <a href=""></a>
+                                <span><i></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+        Etape 3 :
+            3.1 section heading
+                <section class="heading">
+                    <p class="title">Bookmark Manager</p>
+                    <p class="subtitle">Your Custom Bookmark Manager</p>
+                </section>
+
+            3.2 section create 
+                <section class="create">
+                    <form class="add">
+                        <input type="text" name="link" placeholder="Link" autocomplete="off" required>
+                        <input type="text" name="title" placeholder="title" autocomplete="off" maxlength="35" required>
+                        <select name="category">
+                            <option value="youtube">YouTube</option>
+                            <option value="netflix">Netflix</option>
+                            <option value="prime">Prime</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <input type="submit" value="Bookmark">
+                    </form>
+                </section>
+
+            3.3 section bookmark
+                <section class="bookmark">
+                    <div class="category-list">
+                        <span class="active">All</span>
+                        <span>YouTube</span>
+                        <span>Netflix</span>
+                        <span>Prime</span>
+                        <span>Other</span>
+                    </div>
+                    <div class="cards">
+                        <div class="card">
+                            <p class="title">Lorem ipsum dolor sit.</p>
+                            <div class="sub-information">
+                                <p>
+                                    <span class="category">YouTube</span>
+                                </p>
+                                <a href="" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                                <a href="" target="_blank"><i class="bi bi-google search"></i></a>
+                                <span><i class="bi bi-trash delete" data-id=""></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+        Etape 4 : Code complet HTML
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta http-equiv="X-UA-Compatible" content="IE=edge">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                
+                <title>Bookmark Manager</title>
+                <link rel="shortcut icon" href="mark_save_bookmark_icon_.ico" type="image/x-icon">
+                <link rel="stylesheet" href="style.css">
+            </head>
+
+            <body>
+                <main>
+                    <div class="outer-wrap">
+                        <div class="inner-wrap">
+                            <section class="heading">
+                                <p class="title">Bookmark Manager</p>
+                                <p class="subtitle">Your Custom Bookmark Manager</p>
+                            </section>
+
+                            <section class="create">
+                                <form class="add">
+                                    <input type="text" name="link" placeholder="Link" autocomplete="off" required>
+                                    <input type="text" name="title" placeholder="title" autocomplete="off" maxlength="35" required>
+                                    <select name="category">
+                                        <option value="youtube">YouTube</option>
+                                        <option value="netflix">Netflix</option>
+                                        <option value="prime">Prime</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <input type="submit" value="Bookmark">
+                                </form>
+                            </section>
+                            
+                            <section class="bookmark">
+                                <div class="category-list">
+                                    <span class="active">All</span>
+                                    <span>YouTube</span>
+                                    <span>Netflix</span>
+                                    <span>Prime</span>
+                                    <span>Other</span>
+                                </div>
+                                <div class="cards">
+                                    <div class="card">
+                                        <p class="title">Lorem ipsum dolor sit.</p>
+                                        <div class="sub-information">
+                                            <p>
+                                                <span class="category">YouTube</span>
+                                            </p>
+                                            <a href="" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                                            <a href="" target="_blank"><i class="bi bi-google search"></i></a>
+                                            <span><i class="bi bi-trash delete" data-id=""></i></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </main>
+
+                <script type="module" src="script.js"></script>
+            </body>
+            </html>
+
+Video 2 : Template Structure CSS 
+    CSS :
+    Dans ces étapes, le code complet sera à la fin mais dans chaque étape, le code se suive !
+        Etape 1 :
+            @import url("https://fonts.googleapis.com/css2?family=Poppins");
+            @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.2/font/bootstrap-icons.css");
+
+            :root {
+                // --box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+                --box-shadow: rgba(221, 174, 174, 0.638) 0px 1px 4px;
+                --background-color: #223046;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-size: 16px;
+                font-family: 'Poppins', sans-serif;
+                text-decoration: none;
+                list-style: none;
+            }
+
+        Etape 2 :
+
+            .outer-wrap {
+                width: 100%;
+                min-height: 100vh;
+                background-color: var(--background-color);
+                padding: 30px;
+            }
+
+            .inner-wrap {
+                max-width: 1200px;
+                margin: auto;
+            }
+
+        Etape 3 : 
+            .heading {
+                margin: 30px auto;
+            }
+
+            .heading .title {
+                font-size: 30px;
+                color: #ffffff;
+                font-weight: 800;
+                text-align: center;
+            }
+
+            .heading .subtitle {
+                font-size: 20px;
+                color: #ffffff;
+                font-weight: 500;
+                text-align: center;
+            }
+
+        Etape 4 :
+            .create {
+                background-color: var(--white);
+                padding: 20px;
+                border-radius: 5px;
+                box-shadow: var(--box-shadow);
+            }
+
+            .create .add {
+                display: flex;
+                /* justify-content: space-between; */
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .create .add input#link {
+                flex-grow: 1;
+            }
+
+            .create form input, .create form select {
+                font-size: 18px;
+                border-radius: 7px;
+                border: 1px solid #d1d1d1;
+                padding: 10px;
+            } 
+
+            .create form option {
+                font-size: 15px;
+            }
+
+            .create form.add input#bookmark {
+                border: 0px;
+                border-radius: 3px;
+                background-color: #2666CF;
+                color: var(--white);
+                padding: 10px 20px;
+            }
+
+            .create form.add input#bookmark:hover {
+                background-color: rgb(20, 67, 138);
+                cursor: pointer;
+                transition: .5s ease-in-out;
+            }
+
+        Etape 5 :
+            .category-list {
+                margin: 40px 0px;
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .category-list span {
+                padding: 10px;
+                border-radius: 3px;
+                background-color: var(--white);
+                box-shadow: var(--box-shadow);
+                cursor: pointer;
+                margin: 5px;
+            }
+
+            .category-list span:hover {
+                background-color: #cdcfd9;
+                transition: .5s ease-in-out;
+            }
+
+            .category-list .active {
+                background-color: #2666CF !important;
+                color: var(--white);
+            }
+
+        Etape 6 :
+            .cards {
+                display: flex;
+                justify-content: space-evenly;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin: 25px 0px;
+            }
+
+            .card {
+                background-color: var(--white);
+                box-shadow: var(--box-shadow);
+                padding: 10px;
+                border-radius: 5px;
+                width: 350px;
+                margin: 7px 0px;
+            }
+
+            .card:hover {
+                background-color: #e1e3e9;
+                transition: .5s ease-in-out;
+            }
+
+            .card .sub-information {
+                display: flex;
+                margin-top: 10px;
+                cursor: pointer;
+            }
+
+            .card .sub-information p {
+                flex-grow: 1;
+            }
+
+            .card .sub-information .category {
+                background-color: #2666CF;
+                border-radius: 3px;
+                padding: 3.5px 7px;
+                color: var(--white);
+            }
+
+            .card .sub-information i {
+                margin: 5px;
+                font-size: 18px;
+            }
+
+            .card .sub-information .website {
+                color: #393e46;
+            }
+
+            .card .sub-information .search {
+                color: #2666CF;
+            }
+
+            .card .sub-information .delete {
+                color: #5a2a31;
+                cursor: pointer;
+            }
+
+            @media (max-width: 800px) {
+                .create .add {
+                    flex-direction: column;
+                }
+
+                .card {
+                    flex-grow: 1;
+                }
+            }
+
+        Etape 7 : Code complet 
+            @import url("https://fonts.googleapis.com/css2?family=Poppins");
+            @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.2/font/bootstrap-icons.css");
+
+            :root {
+                --box-shadow: rgba(221, 174, 174, 0.638) 0px 1px 4px;
+                --background-color-page: #223046;
+                --white: #ffffff;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-size: 16px;
+                font-family: 'Poppins', sans-serif;
+                text-decoration: none;
+                list-style: none;
+            }
+
+            /* main */    
+                .outer-wrap {
+                    width: 100%;
+                    min-height: 100vh;
+                    background-color: var(--background-color-page);
+                    padding: 30px;
+                }
+
+                .inner-wrap {
+                    max-width: 1200px;
+                    margin: auto;
+                }
+
+            /* heading */
+                .heading {
+                    margin: 30px auto;
+                }
+
+                .heading .title {
+                    font-size: 30px;
+                    color: var(--white);
+                    font-weight: 800;
+                    text-align: center;
+                }
+
+                .heading .subtitle {
+                    font-size: 20px;
+                    color: var(--white);
+                    font-weight: 500;
+                    text-align: center;
+                }
+
+            /* section create */
+                .create {
+                    background-color: var(--white);
+                    padding: 20px;
+                    border-radius: 5px;
+                    box-shadow: var(--box-shadow);
+                }
+
+                .create .add {
+                    display: flex;
+                    /* justify-content: space-between; */
+                    flex-wrap: wrap;
+                    gap: 20px;
+                }
+
+                .create .add input#link {
+                    flex-grow: 1;
+                }
+
+                .create form input, .create form select {
+                    font-size: 18px;
+                    border-radius: 7px;
+                    border: 1px solid #d1d1d1;
+                    padding: 10px;
+                } 
+
+                .create form option {
+                    font-size: 15px;
+                }
+
+                .create form.add input#bookmark {
+                    border: 0px;
+                    border-radius: 3px;
+                    background-color: #2666CF;
+                    color: var(--white);
+                    padding: 10px 20px;
+                }
+
+                .create form.add input#bookmark:hover {
+                    background-color: rgb(20, 67, 138);
+                    cursor: pointer;
+                    transition: .5s ease-in-out;
+                }
+
+                /* section category */
+                .category-list {
+                    margin: 40px 0px;
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                }
+
+                .category-list span {
+                    padding: 10px;
+                    border-radius: 3px;
+                    background-color: var(--white);
+                    box-shadow: var(--box-shadow);
+                    cursor: pointer;
+                    margin: 5px;
+                }
+
+                .category-list span:hover {
+                    background-color: #cdcfd9;
+                    transition: .5s ease-in-out;
+                }
+
+                .category-list .active {
+                    background-color: #2666CF !important;
+                    color: var(--white);
+                }
+
+            /* section Cards */
+                .cards {
+                    display: flex;
+                    justify-content: space-evenly;
+                    flex-wrap: wrap;
+                    gap: 10px;
+                    margin: 25px 0px;
+                }
+
+                .card {
+                    background-color: var(--white);
+                    box-shadow: var(--box-shadow);
+                    padding: 10px;
+                    border-radius: 5px;
+                    width: 350px;
+                    margin: 7px 0px;
+                }
+
+                .card:hover {
+                    background-color: #e1e3e9;
+                    transition: .5s ease-in-out;
+                }
+
+                .card .sub-information {
+                    display: flex;
+                    margin-top: 10px;
+                    cursor: pointer;
+                }
+
+                .card .sub-information p {
+                    flex-grow: 1;
+                }
+
+                .card .sub-information .category {
+                    background-color: #2666CF;
+                    border-radius: 3px;
+                    padding: 3.5px 7px;
+                    color: var(--white);
+                }
+
+                .card .sub-information i {
+                    margin: 5px;
+                    font-size: 18px;
+                }
+
+                .card .sub-information .website {
+                    color: #393e46;
+                }
+
+                .card .sub-information .search {
+                    color: #2666CF;
+                }
+
+                .card .sub-information .delete {
+                    color: #5a2a31;
+                    cursor: pointer;
+                }
+
+            /* media tag */
+                @media (max-width: 800px) {
+                    .create .add {
+                        flex-direction: column;
+                    }
+
+                    .card {
+                        flex-grow: 1;
+                    }
+                }
+
+Video 3 : JS - Firebase Setup 
+    Etape 1 :
+        Avant de faire quoique ce soit, il faudrait se rendre au lien suivant :
+            > https://console.firebase.google.com/u/0/
+
+            Créer un projet au nom de "bookmark", ensuite créer un bdd au même nom.
+                > Allez dans ajouter une application ensuite selectionner web
+                > Entrer "bookmark", cliquez sur enregistrer
+                > Dans la partie "Ajouter le SDK Firebase"
+                    Copier le code de la balise script dans votre fichier .js
+                > Cliquez sur Accéder à la console
+
+            Une fois que tout est fait créer votre bdd en cliquant sur Firestore Database qui est dans créer.
+            Lors de la création : 
+                1. Sélectionner "l'édition standard"
+                2. Id et emplacement choisissez "eur3" pour la bdd 
+                3. Dans configurer choisissez "Démarrer en mode test" puis cliquez "Créer"
+
+            La dernière étape, créer une collection et nommer le "bookmarks"
+
+            Si tout a été bien fait, alors, c'est parfait !
+
+    Etape 2 :
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyDo5JVMZHSOgQKl9g3xS77YKXAHVVnG_UA",
+            authDomain: "bookmark-f152e.firebaseapp.com",
+            projectId: "bookmark-f152e",
+            storageBucket: "bookmark-f152e.firebasestorage.app",
+            messagingSenderId: "281860869024",
+            appId: "1:281860869024:web:d47e42abae028c801472c5"
+        };
+
+        const app = initializeApp(firebaseConfig);
+
+    Etape 3 :
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+        // On ajoute ceci : 
+        > import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyDo5JVMZHSOgQKl9g3xS77YKXAHVVnG_UA",
+            authDomain: "bookmark-f152e.firebaseapp.com",
+            projectId: "bookmark-f152e",
+            storageBucket: "bookmark-f152e.firebasestorage.app",
+            messagingSenderId: "281860869024",
+            appId: "1:281860869024:web:d47e42abae028c801472c5"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        > const db = getFirestore();
+        > const colRef = collection(db, "bookmarks")
+
+    Etape 4 :
+        // Ajouter le code de l'étape 3
+
+        // On importe firestore à partir de firebase
+        import { getFirestore, collection, addDoc, > serverTimestamp < } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+
+        // On ajoute un evenement
+        const addForm = document.querySelector(".add");
+        addForm.addEventListener("submit", event => {
+            event.preventDefault();
+
+            addDoc(colRef, {
+                link: addForm.link.value,
+                title: addForm.title.value,
+                category: addForm.category.value,
+                createdAt: serverTimestamp()
+            })
+            .then(() => {
+                addForm.reset();
+            })
+        });
+    
+        Si tout est bien, tester le code
+
+Video 4 : Access document
+    Ces codes sont à écrire juste après l'evenement addForm
+    Etape 1 :
+
+        1.1
+            // Test pour voir le donnée via console.log(...)
+            import { getFirestore, collection, > getDocs <, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+            const cards = document.querySelector(".cards");
+            getDocs(colRef)
+                .then(data => {
+                    console.log(data)
+                })
+
+        1.2
+            const cards = document.querySelector(".cards");
+            getDocs(colRef)
+                .then(data => {
+                    data.docs.forEach(document => {
+                        console.log(document.data(), document.id)
+                    })
+                })
+
+        1.3 
+            const cards = document.querySelector(".cards");
+            getDocs(colRef)
+                .then(data => {
+                    data.docs.forEach(document => {
+                        cards.innerHTML += `                            
+                            <div class="card">
+                                <p class="title">${document.data().title}</p>
+                                <div class="sub-information">
+                                    <p>
+                                        <span class="category ${document.data().category}">${document.data().category}</span>
+                                    </p>
+                                    <a href="" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                                    <a href="" target="_blank"><i class="bi bi-google search"></i></a>
+                                    <span><i class="bi bi-trash delete" data-id=""></i></span>
+                                </div>
+                            </div>`;
+                    })
+                })
+
+        1.4 Ajouter ceci dans CSS dans la section category & :root 
+            :root {
+                --box-shadow: rgba(221, 174, 174, 0.638) 0px 1px 4px;
+                --background-color-page: #223046;
+                --netflix: #e50914;
+                --youtube: #ff0000;
+                --prime: #00a8e1;
+                --other: blue;
+                --white: #ffffff;
+            }
+
+            .card .sub-information .category.netflix {
+                background-color: var(--netflix);
+            }
+
+            .card .sub-information .category.youtube {
+                background-color: var(--youtube);
+            }
+
+            .card .sub-information .category.prime {
+                background-color: var(--prime);
+            }
+
+            .card .sub-information .category.other {
+                background-color: var(--other);
+            }
+
+    Etape 2 :
+        2.1
+            function generateTemplateHTML(response, id) {
+                return `     
+                <div class="card">
+                    <p class="title">${response.title}</p>
+                    <div class="sub-information">
+                        <p>
+                            <span class="category ${response.category}">${response.category}</span>
+                        </p>
+                        <a href="${response.link}" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                        <a href="" target="_blank"><i class="bi bi-google search"></i></a>
+                        <span><i class="bi bi-trash delete" data-id="${id}"></i></span>
+                    </div>
+                </div>`;
+            }
+
+            const cards = document.querySelector(".cards");
+            getDocs(colRef)
+                .then(data => {
+                    data.docs.forEach(document => {
+                        cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                    })
+                })
+                .catch(error => {
+                    console.log(error);
+                })
+
+
+        2.2 Dans div, on rajoute cette petite modification
+            <p>
+                <span class="category ${response.category}">${response.category[0].toUpperCase()}${response.category.slice(1)}</span>
+            </p>
+
+        2.3 Dans HTML supprimer la class card ou le mettre en commentaire.
+                <div class="cards">
+                    <!--
+                        <div class="card">
+                            <p class="title">Lorem ipsum dolor sit.</p>
+                            <div class="sub-information">
+                                <p>
+                                    <span class="category">YouTube</span>
+                                </p>
+                                <a href="" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                                <a href="" target="_blank"><i class="bi bi-google search"></i></a>
+                                <span><i class="bi bi-trash delete" data-id=""></i></span>
+                            </div>
+                        </div>
+                    -->
+                </div>
+
+        2.4 On ajoute une fonction showCard() pour simplifier 
+
+            const cards = document.querySelector(".cards");
+            function showCard() {
+                cards.innerHTML = "";
+                getDocs(colRef)
+                .then(data => {
+                    data.docs.forEach(document => {
+                        cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                    })
+                }).catch(error => {
+                    console.log(error);
+                })
+            }
+
+            showCard();
+
+        2.5 On ajoute cela dans notre addForm(...)
+            addForm.addEventListener("submit", event => {
+                event.preventDefault();
+
+                addDoc(colRef, {
+                    link: addForm.link.value,
+                    title: addForm.title.value,
+                    category: addForm.category.value,
+                    createdAt: serverTimestamp()
+                })
+                .then(() => {
+                    addForm.reset();
+                    showCard();
+                })
+            });
+
+Video 5 : Delete document
+    Etape 1 :
+        // doc pour supprimer un élément individuel & deleteDoc pour supprimer cet element 
+        import {getFirestore, collection, getDocs, addDoc, > deleteDoc, doc <, serverTimestamp}
+
+        // On crée la variable de l'evenement
+        const deleteBtn = document.querySelectorAll("i.delete");
+        deleteBtn.forEach(button => {
+            button.addEventListener("click", event => {
+                
+            })
+        })
+
+    Etape 2 :
+        // button.dataset.id : permet de recupérer l'id
+        const deleteRef = doc(db, "bookmarks", button.dataset.id)
+
+        // Pour supprimer, on retrace l'arboresence à partir du parentElement pour tout supprimer 
+            /*  Ceci est une erreure qui est arriver à Sarda, que je note afin de mieux comprendre 
+                00:05:20
+
+                and then parent element which is card, spam, sub information and card. So it is going to remove this card. Ok. Let me click here. Nothing happens right now. Let me refresh this is here. Let me click. Nothing happens.
+
+
+                00:05:44
+
+                Click on console. OK. I need to check what happened here. We have the query selector all for our delete and delete we have for each we select individual button. OK. Let me try to console the sole information.
+
+
+                00:06:02
+
+                Let's say console dot log and delete buttons. Let's say see you. Node list is empty. OK? OK. OK. That's shocking. But the whole problem here is that this thing is loaded separately at a later stage.
+
+
+                00:06:23
+
+                So at the time of loading the page, when I'm going to load this, this whole information, we don't have any card on the page, we need to call this after loading our page. That means first we have called our show card. All the show cards are created
+
+
+                00:06:41
+
+                and then we need to call this. The problem is the these delete buttons are attached to this card. So first we need to load the card and then we need to attach the delete button. So what I'm going to do is I'm going to convert this into a function. I'm going to say function
+
+
+                00:07:01
+
+                and I'm going to say delete event and I'm going to keep everything inside this function. And I'm going to call these functions after my card is loaded. So I'm going to copy this one.
+
+
+                00:07:21
+
+                So here I'm loading my card. So once my card is loaded, my document is generated, everything is added to my cards, then I can say, OK, add delete event listener. So let me save. Now, let me get here.
+
+
+                00:07:41
+
+                Let me see. All of this is working. Now you can see for the first loop, second, loop, 3rd, 4th and 5th. So now this is working. If you observe this is working. Now here I have information about the consul law.
+
+
+                00:08:01
+
+                So now this is working and I'm calling this for each individual button. So this is working. I know now. So if I try to delete anything, let's say this one, let me delete, it's gone from here. It's also gone from here.
+
+
+                00:08:21
+
+                And if I refresh now, you can see it's gone. So that's how it is going to work. Remember what the mistake we did at the initial level is that we are trying to attach an event listener to delete button. But our delete button is not loaded. Our card was not loaded. So first we need to
+
+
+                00:08:40
+
+                get the card. Once our card is loaded, then we're going to attach the delete event listener. So I hope you got the idea. That's how it is going to work. And we are dependent on these two functions from our fire store.
+
+
+                00:09:01
+
+                That's all for this lecture. I hope you got the idea. Now, in the next one, what we are going to focus on is this youtube thing. The other thing we can also do is we can set time for our delete event listener if you think that it is going to take some time, this whole thing. So we can do that after several seconds.
+
+
+                00:09:22
+
+                Also, let me try to take it out and try to add it after the loop. Uh Currently, I'm adding this in the loop. So it is going to be called multiple times. Let me add it after the loop. So it will add
+
+
+                00:09:40
+
+                events to all of them in one go. OK? Uh Let me try to delete something from Ali Abdal. Let me delete this is gone. Let me refresh and it's not there now, it's gone. Awesome. So that means it is working. Now our delete event listener is working. Make sure to keep it out of the loop.  
+            */
+            // Ce code a une erreure, qu'il faut resoudre !
+                const deleteBtns = document.querySelectorAll("i.delete");
+                deleteBtns.forEach(button => {
+                    button.addEventListener("click", event => {
+                        const deleteRef = doc(db, "bookmarks", button.dataset.id);
+                        deleteDoc(deleteRef) 
+                            .then(() => {
+                                button.parentElement.parentElement.parentElement.remove();
+                            })
+                    })
+                })
+
+            2.1 On ajoute un console.log()
+                const deleteBtns = document.querySelectorAll("i.delete");
+                > console.log(deleteBtns);
+                deleteBtns.forEach(button => {
+                    button.addEventListener("click", event => {
+                        const deleteRef = doc(db, "bookmarks", button.dataset.id);
+                        deleteDoc(deleteRef) 
+                            .then(() => {
+                                button.parentElement.parentElement.parentElement.remove();
+                            })
+                    })
+                })
+
+            2.2 On met tout le code dans une fonction deleteEvent()
+                function deleteEvent(){
+                    const deleteBtns = document.querySelectorAll("i.delete");
+                    console.log(deleteBtns);
+                    deleteBtns.forEach(button => {
+                        button.addEventListener("click", event => {
+                            const deleteRef = doc(db, "bookmarks", button.dataset.id);
+                            deleteDoc(deleteRef) 
+                                .then(() => {
+                                    button.parentElement.parentElement.parentElement.remove();
+                                })
+                        })
+                    })
+                }
+
+                // On met cette fonction dans showCard()
+                    cards.innerHTML = "";
+                    getDocs(colRef)
+                    .then(data => {
+                        data.docs.forEach(document => {
+                            cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                            > deleteEvent();
+                        })
+                    })
+
+            2.3 Maintenant tout devrait bien se passer 
+            et enfin supprimer console.log() dans deleteEvent()
+            
+                function deleteEvent(){
+                    const deleteBtns = document.querySelectorAll("i.delete");
+                    // console.log(deleteBtns);
+                    deleteBtns.forEach(button => {
+                        button.addEventListener("click", event => {
+                            const deleteRef = doc(db, "bookmarks", button.dataset.id);
+                            deleteDoc(deleteRef) 
+                                .then(() => {
+                                    button.parentElement.parentElement.parentElement.remove();
+                                })
+                        })
+                    })
+                }
+
+                function showCard() {
+                    cards.innerHTML = "";
+                    getDocs(colRef)
+                    .then(data => {
+                        data.docs.forEach(document => {
+                            cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                            deleteEvent();
+                        })
+                    }).catch(error => {
+                        console.log(error);
+                    })
+                }
+                --------------
+                Pour showCard(), enlever deleteEvent() dans data.docs.forEach(...) 
+                    function showCard() {
+                        cards.innerHTML = "";
+                        getDocs(colRef)
+                        .then(data => {
+                            data.docs.forEach(document => {
+                                cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                            })
+                            > deleteEvent();
+                        }).catch(error => {
+                            console.log(error);
+                        })
+                    }
+                    
+Video 6 : Filter Documents
+
+    Etape 1
+        // On ajoute where & query dans import
+        import { ..., query, where, ... }
+
+        // On crée une variable pour tester si on peut recupérer/identifier le span par un clique 
+        const categoryList = document.querySelector(".category-list");
+        categoryList.addEventListener("click", event => {
+            if(event.target.tagName === "SPAN") {
+                console.log(event.target.innerText)
+            }
+        })
+
+    Etape 2
+
+        2.1 toLowerCase() parce que dans la bdd, tout est en miniscule
+            categoryList.addEventListener("click", event => {
+                if(event.target.tagName === "SPAN") {
+                    const qRef = query(colRef, where("category", "==", event.target.innerText.toLowerCase()))
+                }
+            })
+
+        2.2 On recupère à l'aide getDocs() la référence que nous chercons.
+        Mais avant on vide le HTML !
+        cards.innerHTML = "";
+
+        2.3 Voici à quoi le code doit ressembler 
+
+            const categoryList = document.querySelector(".category-list");
+            categoryList.addEventListener("click", event => {
+                if(event.target.tagName === "SPAN") {
+                    const qRef = query(colRef, where("category", "==", event.target.innerText.toLowerCase()))
+                    cards.innerHTML = "";
+                    getDocs(qRef)
+                        .then(data => {
+                            data.docs.forEach(document => {
+                                cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                            })
+                            deleteEvent();
+                        })
+                        .catch(error => {
+                            console.log(error);            
+                        })
+                }
+            })
+
+    Etape 3 
+        // Dans cette étape il faut faire en sorte que lorsqu'on clic sur All du span,
+        Tout les cards, apparait.
+
+        // cette fonction recoit une var qui mets tous en miniscule 
+        function filterCards(category) {
+
+            // Si on clic sur "all", on affiche tout sinon les parties
+            // Aussi, on n'a pas all dans notre base d'où il reçoit tous les elements
+            if(category === "all") {
+                showCard()
+            } else {
+                const qRef = query(colRef, where("category", "==", category))
+                cards.innerHTML = "";
+                getDocs(qRef)
+                    .then(data => {
+                        data.docs.forEach(document => {
+                            cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                        })
+                        deleteEvent();
+                    })
+                    .catch(error => {
+                        console.log(error);            
+                    })
+            }
+        }
+
+        const categoryList = document.querySelector(".category-list");
+        categoryList.addEventListener("click", event => {
+            if(event.target.tagName === "SPAN") {
+                filterCards(event.target.innerText.toLowerCase())
+            }
+        })
+
+    Etape 4 
+        Dans cette étape, on va rendre active le span que l'on clique.
+        
+        4.1 On crée la variable
+            const categorySpan = document.querySelectorAll(".category-list span");
+
+        4.2 On ajoute dans la condition, forEach de parcourir tous les span, 
+        et celle qui sera active, on le supprime 
+            categorySpan.forEach(span => span.classList.remove("active")) 
+
+        4.3 Le span Sélectionner, est rendu active 
+              event.target.classList.add('active');
+
+        4.4 Voici à quoi ressemble le code
+            const categorySpan = document.querySelectorAll(".category-list span");
+
+            categoryList.addEventListener("click", event => {
+                if(event.target.tagName === "SPAN") {
+                    filterCards(event.target.innerText.toLowerCase());
+                    categorySpan.forEach(span => span.classList.remove("active"));
+                    event.target.classList.add("active");
+                }
+            })
+
+    Etape 5 : Code complet 
+
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+        import { getFirestore, collection, getDocs, addDoc, deleteDoc, doc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyDo5JVMZHSOgQKl9g3xS77YKXAHVVnG_UA",
+            authDomain: "bookmark-f152e.firebaseapp.com",
+            projectId: "bookmark-f152e",
+            storageBucket: "bookmark-f152e.firebasestorage.app",
+            messagingSenderId: "281860869024",
+            appId: "1:281860869024:web:d47e42abae028c801472c5"
+        };
+
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore();
+        const colRef = collection(db, "bookmarks");
+
+
+        function deleteEvent(){
+            const deleteBtns = document.querySelectorAll("i.delete");
+            deleteBtns.forEach(button => {
+                button.addEventListener("click", event => {
+                    const deleteRef = doc(db, "bookmarks", button.dataset.id);
+                    deleteDoc(deleteRef) 
+                        .then(() => {
+                            button.parentElement.parentElement.parentElement.remove();
+                        })
+                })
+            })
+        }
+
+        const addForm = document.querySelector(".add");
+        addForm.addEventListener("submit", event => {
+            event.preventDefault();
+
+            addDoc(colRef, {
+                link: addForm.link.value,
+                title: addForm.title.value,
+                category: addForm.category.value,
+                createdAt: serverTimestamp()
+            })
+            .then(() => {
+                addForm.reset();
+                showCard();
+            })
+        });
+
+
+        function generateTemplateHTML(response, id) {
+            return `     
+            <div class="card">
+                <p class="title">${response.title}</p>
+                <div class="sub-information">
+                    <p>
+                        <span class="category ${response.category}">${response.category[0].toUpperCase()}${response.category.slice(1)}</span>
+                    </p>
+                    <a href="${response.link}" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                    <a href="https://www.google.com/search?q=${response.title}" target="_blank"><i class="bi bi-google search"></i></a>
+                    <span><i class="bi bi-trash delete" data-id="${id}"></i></span>
+                </div>
+            </div>`;
+        }
+
+
+        const cards = document.querySelector(".cards");
+        function showCard() {
+            cards.innerHTML = "";
+            getDocs(colRef)
+            .then(data => {
+                data.docs.forEach(document => {
+                    cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                })
+                deleteEvent();
+            }).catch(error => {
+                console.log(error);
+            })
+        } 
+        showCard();
+
+        function filterCards(category) {
+            if(category === "all") {
+                showCard()
+            } else {
+                const qRef = query(colRef, where("category", "==", category))
+                cards.innerHTML = "";
+                getDocs(qRef)
+                    .then(data => {
+                        data.docs.forEach(document => {
+                            cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                        })
+                        deleteEvent();
+                    })
+                    .catch(error => {
+                        console.log(error);            
+                    })
+            }
+
+        }
+
+        const categoryList = document.querySelector(".category-list");
+        const categorySpan = document.querySelectorAll(".category-list span");
+
+        categoryList.addEventListener("click", event => {
+            if(event.target.tagName === "SPAN") {
+                filterCards(event.target.innerText.toLowerCase());
+                categorySpan.forEach(span => span.classList.remove("active"));
+                event.target.classList.add("active");
+            }
+        })
+
+Tous les codes complets HMTL/CSS/JS: 
+    HTML :
+        <!DOCTYPE html>
+        <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta http-equiv="X-UA-Compatible" content="IE=edge">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                
+                <title>Bookmark Manager</title>
+                <link rel="shortcut icon" href="mark_save_bookmark_icon_.ico" type="image/x-icon">
+                <link rel="stylesheet" href="style.css">
+            </head>
+
+            <body>
+                <main>
+                    <div class="outer-wrap">
+                        <div class="inner-wrap">
+                            <section class="heading">
+                                <p class="title">Bookmark Manager</p>
+                                <p class="subtitle">Your Custom Bookmark Manager</p>
+                            </section>
+
+                            <section class="create">
+                                <form class="add">
+                                    <input type="text" name="link" id="link" placeholder="Link" autocomplete="off" required>
+                                    <input type="text" name="title" placeholder="title" autocomplete="off" maxlength="35" required>
+                                    <select name="category">
+                                        <option value="youtube">YouTube</option>
+                                        <option value="netflix">Netflix</option>
+                                        <option value="prime">Prime</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <input type="submit" value="Bookmark" id="bookmark">
+                                </form>
+                            </section>
+                            
+                            <section class="bookmark">
+                                <div class="category-list">
+                                    <span class="active">All</span>
+                                    <span>YouTube</span>
+                                    <span>Netflix</span>
+                                    <span>Prime</span>
+                                    <span>Other</span>
+                                </div>
+                                <div class="cards">
+                                    <!--
+                                        <div class="card">
+                                            <p class="title">Lorem ipsum dolor sit.</p>
+                                            <div class="sub-information">
+                                                <p>
+                                                    <span class="category">YouTube</span>
+                                                </p>
+                                                <a href="" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                                                <a href="" target="_blank"><i class="bi bi-google search"></i></a>
+                                                <span><i class="bi bi-trash delete" data-id=""></i></span>
+                                            </div>
+                                        </div>
+                                    -->
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </main>
+
+                <script type="module" src="script.js"></script>
+            </body>
+        </html>
+
+    CSS :
+
+    Version 1
+        @import url("https://fonts.googleapis.com/css2?family=Poppins");
+        @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.2/font/bootstrap-icons.css");
+
+        :root {
+            --box-shadow: rgba(221, 174, 174, 0.638) 0px 1px 4px;
+            --background-color-page: #223046;
+            --netflix: #e50914;
+            --youtube: #ff0000;
+            --prime: #00a8e1;
+            --other: rgb(169, 192, 24);
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 16px;
+            font-family: 'Poppins', sans-serif;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        .outer-wrap {
+            width: 100%;
+            min-height: 100vh;
+            background-color: var(--background-color-page);
+            padding: 30px;
+        }
+
+        .inner-wrap {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* heading */
+            .heading {
+                margin: 30px auto;
+            }
+
+            .heading .title {
+                font-size: 30px;
+                color: var(--white);
+                font-weight: 800;
+                text-align: center;
+            }
+
+            .heading .subtitle {
+                font-size: 20px;
+                color: var(--white);
+                font-weight: 500;
+                text-align: center;
+            }
+
+        /* section create */
+            .create {
+                background-color: var(--white);
+                padding: 20px;
+                border-radius: 5px;
+                box-shadow: var(--box-shadow);
+            }
+
+            .create .add {
+                display: flex;
+                /* justify-content: space-between; */
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .create .add input#link {
+                flex-grow: 1;
+            }
+
+            .create form input, .create form select {
+                font-size: 18px;
+                border-radius: 7px;
+                border: 1px solid #d1d1d1;
+                padding: 10px;
+            } 
+
+            .create form option {
+                font-size: 15px;
+            }
+
+            .create form.add input#bookmark {
+                border: 0px;
+                border-radius: 3px;
+                background-color: #2666CF;
+                color: var(--white);
+                padding: 10px 20px;
+            }
+
+            .create form.add input#bookmark:hover {
+                background-color: rgb(20, 67, 138);
+                cursor: pointer;
+                transition: .5s ease-in-out;
+            }
+
+        /* section category */
+            .category-list {
+                margin: 40px 0px;
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .category-list span {
+                padding: 10px;
+                border-radius: 3px;
+                background-color: var(--white);
+                box-shadow: var(--box-shadow);
+                cursor: pointer;
+                margin: 5px;
+            }
+
+            .category-list span:hover {
+                background-color: #cdcfd9;
+                transition: .5s ease-in-out;
+            }
+
+            .category-list .active {
+                background-color: #2666CF !important;
+                color: var(--white);
+            }
+
+        /* section Cards */
+            .cards {
+                display: flex;
+                justify-content: space-evenly;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin: 25px 0px;
+            }
+
+            .card {
+                background-color: var(--white);
+                box-shadow: var(--box-shadow);
+                padding: 10px;
+                border-radius: 5px;
+                width: 350px;
+                margin: 7px 0px;
+            }
+
+            .card:hover {
+                background-color: #e1e3e9;
+                transition: .5s ease-in-out;
+            }
+
+            .card .sub-information {
+                display: flex;
+                margin-top: 10px;
+                cursor: pointer;
+            }
+
+            .card .sub-information p {
+                flex-grow: 1;
+            }
+
+            .card .sub-information .category {
+                background-color: #2666CF;
+                border-radius: 3px;
+                padding: 3.5px 7px;
+                color: var(--white);
+            }
+
+            .card .sub-information .category.netflix {
+                background-color: var(--netflix);
+            }
+
+            .card .sub-information .category.youtube {
+                background-color: var(--youtube);
+            }
+
+            .card .sub-information .category.prime {
+                background-color: var(--prime);
+            }
+
+            .card .sub-information .category.other {
+                background-color: var(--other);
+            }
+
+            .card .sub-information i {
+                margin: 5px;
+                font-size: 18px;
+            }
+
+            .card .sub-information .website {
+                color: #393e46;
+            }
+
+            .card .sub-information .search {
+                color: #2666CF;
+            }
+
+            .card .sub-information .delete {
+                color: #5a2a31;
+                cursor: pointer;
+            }
+
+        /* media tag */
+            @media (max-width: 800px) {
+                .create .add {
+                    flex-direction: column;
+                }
+
+                .card {
+                    flex-grow: 1;
+                }
+            }
+
+    Version 2 
+        @import url("https://fonts.googleapis.com/css2?family=Poppins");
+        @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.2/font/bootstrap-icons.css");
+
+        :root {
+            --box-shadow: rgba(16, 9, 9, 0.946) 0px 2px 5px;
+
+            --background-color-page: #223046;
+            --netflix: #e50914;
+            --youtube: #ff0000;
+            --prime: #00a8e1;
+            --other: rgb(169, 192, 24);
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 16px;
+            font-family: 'Poppins', sans-serif;
+            text-decoration: none;
+            list-style: none;
+            transition: all .3s ease;
+        }
+
+        .outer-wrap {
+            width: 100%;
+            min-height: 100vh;
+            background-color: var(--background-color-page);
+            padding: 30px;
+        }
+
+        .inner-wrap {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* heading */
+        .heading {
+            margin: 30px auto;
+        }
+
+        .heading .title {
+            font-size: 30px;
+            color: var(--white);
+            font-weight: 800;
+            text-align: center;
+        }
+
+        .heading .subtitle {
+            font-size: 20px;
+            color: var(--white);
+            font-weight: 500;
+            text-align: center;
+        }
+
+        /* section create */
+        .create {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: var(--box-shadow);
+        }
+
+        .create .add {
+            display: flex;
+            /* justify-content: space-between; */
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .create .add input#link {
+            flex-grow: 1;
+        }
+
+        .create form input, .create form select {
+            font-size: 18px;
+            border-radius: 7px;
+            border: 1px solid #d1d1d1;
+            padding: 10px;
+        } 
+
+        .create form option {
+            font-size: 15px;
+        }
+
+        .create form.add input#bookmark {
+            border: 0px;
+            border-radius: 3px;
+            background-color: #2666CF;
+            color: var(--white);
+            padding: 10px 20px;
+        }
+
+        .create form.add input#bookmark:hover {
+            background-color: rgb(20, 67, 138);
+            cursor: pointer;
+        }
+
+        .create #search, .create input#search {
+            width: 100%;
+            margin-top: 15px;
+            font-size: 18px;
+            padding: 10px;
+            border-radius: 7px;
+            border: 1px solid #d1d1d1;
+        }
+
+        .create input#bookmark[value="Update"] {
+            background-color: #FFA500;
+        }
+
+
+        input:focus, select:focus {
+            outline: 2px solid #2666CF;
+            outline-offset: 2px;
+        }
+
+        /* section category */
+        .category-list {
+            margin: 40px 0px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .category-list span {
+            padding: 10px;
+            border-radius: 3px;
+            background-color: var(--white);
+            box-shadow: var(--box-shadow);
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .category-list span:hover {
+            background-color: #cdcfd9;
+        }
+
+        .category-list .active {
+            background-color: #2666CF !important;
+            color: var(--white);
+        }
+
+        .category-list span.active {
+            background-color: #2666CF;
+            color: var(--white);
+            transform: scale(1.05);
+        }
+
+        /* section Cards */
+        .cards {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 25px 0px;
+        }
+
+        .card {
+            background-color: var(--white);
+            box-shadow: var(--box-shadow);
+            padding: 10px;
+            border-radius: 5px;
+            width: 350px;
+            margin: 7px 0px;
+            transition: transform .3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background-color: #e1e3e9;
+        }
+
+        .card .sub-information {
+            display: flex;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .card .sub-information p {
+            flex-grow: 1;
+        }
+
+        .card .sub-information .category {
+            background-color: #2666CF;
+            border-radius: 3px;
+            padding: 3.5px 7px;
+            color: var(--white);
+        }
+
+        .card .sub-information .category.netflix {
+            background-color: var(--netflix);
+        }
+
+        .card .sub-information .category.youtube {
+            background-color: var(--youtube);
+        }
+
+        .card .sub-information .category.prime {
+            background-color: var(--prime);
+        }
+
+        .card .sub-information .category.other {
+            background-color: var(--other);
+        }
+
+        .card .sub-information i {
+            margin: 5px;
+            font-size: 18px;
+        }
+
+        .card .sub-information i:hover {
+        transform: scale(1.2);
+        }
+
+        .card .sub-information .website {
+            color: #393e46;
+        }
+
+        .card .sub-information .search {
+            color: #2666CF;
+        }
+
+        .card .sub-information .delete {
+            color: #5a2a31;
+            cursor: pointer;
+        }
+
+        .card .sub-information .edit {
+            color: #da1208;
+            cursor: pointer;
+        }
+
+
+
+        /* media tag */
+        @media (max-width: 800px) {
+            .create .add {
+                flex-direction: column;
+            }
+
+            .card {
+                flex-grow: 1;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .card {
+                width: 100%;
+            }
+
+            .create form input, .create form select {
+                font-size: 16px;
+            }
+        }
+
+
+    JS : 
+        Version 1 
+            import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+            import { getFirestore, collection, getDocs, addDoc, deleteDoc, doc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+            const firebaseConfig = {
+                apiKey: "AIzaSyDo5JVMZHSOgQKl9g3xS77YKXAHVVnG_UA",
+                authDomain: "bookmark-f152e.firebaseapp.com",
+                projectId: "bookmark-f152e",
+                storageBucket: "bookmark-f152e.firebasestorage.app",
+                messagingSenderId: "281860869024",
+                appId: "1:281860869024:web:d47e42abae028c801472c5"
+            };
+
+
+            const app = initializeApp(firebaseConfig);
+            const db = getFirestore();
+            const colRef = collection(db, "bookmarks");
+            const categoryList = document.querySelector(".category-list");
+            const categorySpan = document.querySelectorAll(".category-list span");
+            const cards = document.querySelector(".cards");
+            const addForm = document.querySelector(".add");
+
+
+            addForm.addEventListener("submit", event => {
+                event.preventDefault();
+
+                addDoc(colRef, {
+                    link: addForm.link.value,
+                    title: addForm.title.value,
+                    category: addForm.category.value,
+                    createdAt: serverTimestamp()
+                })
+                .then(() => {
+                    addForm.reset();
+                    showCard();
+                })
+            });
+
+            function deleteEvent(){
+                const deleteBtns = document.querySelectorAll("i.delete");
+                deleteBtns.forEach(button => {
+                    button.addEventListener("click", event => {
+                        const deleteRef = doc(db, "bookmarks", button.dataset.id);
+                        deleteDoc(deleteRef) 
+                            .then(() => {
+                                button.parentElement.parentElement.parentElement.remove();
+                            })
+                    })
+                })
+            }
+
+            function generateTemplateHTML(response, id) {
+                return `     
+                <div class="card">
+                    <p class="title">${response.title}</p>
+                    <div class="sub-information">
+                        <p>
+                            <span class="category ${response.category}">${response.category[0].toUpperCase()}${response.category.slice(1)}</span>
+                        </p>
+                        <a href="${response.link}" target="_blank"> <i class="bi bi-box-arrow-up-right website"></i> </a>
+                        <a href="https://www.google.com/search?q=${response.title}" target="_blank"><i class="bi bi-google search"></i></a>
+                        <span><i class="bi bi-trash delete" data-id="${id}"></i></span>
+                    </div>
+                </div>`;
+            }
+
+
+            function showCard() {
+                cards.innerHTML = "";
+                getDocs(colRef)
+                .then(data => {
+                    data.docs.forEach(document => {
+                        cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                    })
+                    deleteEvent();
+                }).catch(error => {
+                    console.log(error);
+                })
+            } 
+            showCard();
+
+            function filterCards(category) {
+                if(category === "all") {
+                    showCard()
+                } else {
+                    const qRef = query(colRef, where("category", "==", category))
+                    cards.innerHTML = "";
+                    getDocs(qRef)
+                        .then(data => {
+                            data.docs.forEach(document => {
+                                cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                            })
+                            deleteEvent();
+                        })
+                        .catch(error => {
+                            console.log(error);            
+                        })
+                }
+
+            }
+
+            categoryList.addEventListener("click", event => {
+                if(event.target.tagName === "SPAN") {
+                    filterCards(event.target.innerText.toLowerCase());
+                    categorySpan.forEach(span => span.classList.remove("active"));
+                    event.target.classList.add("active");
+                }
+            })
+
+        Version 2 
+            import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+            import { getFirestore, collection, getDocs, addDoc, deleteDoc, updateDoc, doc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+            const firebaseConfig = {
+                apiKey: "AIzaSyDo5JVMZHSOgQKl9g3xS77YKXAHVVnG_UA",
+                authDomain: "bookmark-f152e.firebaseapp.com",
+                projectId: "bookmark-f152e",
+                storageBucket: "bookmark-f152e.firebasestorage.app",
+                messagingSenderId: "281860869024",
+                appId: "1:281860869024:web:d47e42abae028c801472c5"
+            };
+
+            // === Initialisation ===
+                const app = initializeApp(firebaseConfig);
+                const db = getFirestore(app);
+                const colRef = collection(db, "bookmarks");
+
+            // ==============================
+            // 🧩 Sélecteurs principaux
+            // ==============================
+                const categoryList = document.querySelector(".category-list");
+                const categorySpan = document.querySelectorAll(".category-list span");
+                const cards = document.querySelector(".cards");
+                const addForm = document.querySelector(".add");
+                const searchInput = document.getElementById("search");
+                const bookmarkBtn = document.getElementById("bookmark"); // le bouton principal
+
+                // Variable pour savoir si on est en mode édition
+                let editMode = false;
+                let editId = null;
+
+            // ==============================
+            // ➕ Ajouter ou Mettre à jour un bookmark
+            // ==============================
+                addForm.addEventListener("submit", async (event) => {
+                    event.preventDefault();
+
+                    const link = addForm.link.value;
+                    const title = addForm.title.value;
+                    const category = addForm.category.value;
+
+                    // 🔹 Cas 1 : Mode ajout normal
+                    if (!editMode) {
+                        await addDoc(colRef, {
+                            link,
+                            title,
+                            category,
+                            createdAt: serverTimestamp()
+                        });
+
+                    } else {
+                        // 🔹 Cas 2 : Mode édition
+                        const docRef = doc(db, "bookmarks", editId);
+                        await updateDoc(docRef, {
+                            link,
+                            title,
+                            category,
+                            updatedAt: serverTimestamp()
+                        });
+
+                        // Reset mode
+                        editMode = false;
+                        editId = null;
+                        bookmarkBtn.value = "Bookmark";
+                    }
+
+                    // Réinitialiser le formulaire et recharger les cartes
+                    addForm.reset();
+                    showCard();
+                });
+
+            // ==============================
+            // 🗑️ Suppression / ✏️ Édition
+            // ==============================
+                cards.addEventListener("click", async (event) => {
+                    // Supprimer un bookmark
+                    if (event.target.classList.contains("delete")) {
+                        const id = event.target.dataset.id;
+                        const deleteRef = doc(db, "bookmarks", id);
+                        await deleteDoc(deleteRef);
+                        event.target.closest(".card").remove();
+                    }
+
+                    // Modifier un bookmark
+                    if (event.target.classList.contains("edit")) {
+                        const id = event.target.dataset.id;
+                        const docRef = doc(db, "bookmarks", id);
+
+                        // Charger les données depuis Firestore
+                        const snapshot = await getDocs(query(colRef, where("__name__", "==", id)));
+                        snapshot.forEach((document) => {
+                            const data = document.data();
+                            // Remplir le formulaire avec les anciennes valeurs
+                            addForm.link.value = data.link;
+                            addForm.title.value = data.title;
+                            addForm.category.value = data.category;
+
+                            // Passer en mode édition
+                            editMode = true;
+                            editId = id;
+                            bookmarkBtn.value = "Update";
+                        });
+                    }
+                });
+
+            // ==============================
+            // 🖼️ Template HTML d'une carte
+            // ==============================
+                function generateTemplateHTML(response, id) {
+                    return `
+                    <div class="card">
+                        <p class="title">${response.title}</p>
+                        <div class="sub-information">
+                            <p>
+                                <span class="category ${response.category}">
+                                    ${response.category[0].toUpperCase()}${response.category.slice(1)}
+                                </span>
+                            </p>
+                            <a href="${response.link}" target="_blank">
+                                <i class="bi bi-box-arrow-up-right website"></i>
+                            </a>
+                            <a href="https://www.google.com/search?q=${response.title}" target="_blank">
+                                <i class="bi bi-google search"></i>
+                            </a>
+                            <!-- ✏️ Nouveau bouton Modifier -->
+                            <span><i class="bi bi-pencil edit" data-id="${id}"></i></span>
+                            <span><i class="bi bi-trash delete" data-id="${id}"></i></span>
+                        </div>
+                    </div>`;
+                }
+
+            // ==============================
+            // 📦 Afficher toutes les cartes
+            // ==============================
+                function showCard() {
+                    cards.innerHTML = "";
+                    getDocs(colRef)
+                        .then(data => {
+                            data.docs.forEach(document => {
+                                cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                            });
+                        })
+                        .catch(error => console.log(error));
+                }
+                showCard();
+
+            // ==============================
+            // 🧭 Filtrer par catégorie
+            // ==============================
+                function filterCards(category) {
+                    if (category === "all") {
+                        showCard();
+                    } else {
+                        const qRef = query(colRef, where("category", "==", category));
+                        cards.innerHTML = "";
+                        getDocs(qRef)
+                            .then(data => {
+                                data.docs.forEach(document => {
+                                    cards.innerHTML += generateTemplateHTML(document.data(), document.id);
+                                });
+                            })
+                            .catch(error => console.log(error));
+                    }
+                }
+
+            // Gestion du clic sur les boutons de catégorie
+                categoryList.addEventListener("click", event => {
+                    if (event.target.tagName === "SPAN") {
+                        filterCards(event.target.innerText.toLowerCase());
+                        categorySpan.forEach(span => span.classList.remove("active"));
+                        event.target.classList.add("active");
+                    }
+                });
+
+            // ==============================
+            // 🔍 Recherche dynamique
+            // ==============================
+                searchInput.addEventListener("input", () => {
+                    const query = searchInput.value.toLowerCase().trim();
+                    const allCards = document.querySelectorAll(".card");
+
+                    allCards.forEach(card => {
+                        const title = card.querySelector(".title").innerText.toLowerCase();
+                        card.style.display = title.includes(query) ? "block" : "none";
+                    });
+                });
+
+// Pour la suite, ajouter un moyen de modifier et faire des recherches !
