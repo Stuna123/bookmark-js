@@ -300,6 +300,44 @@ input:focus, select:focus {
     cursor: pointer;
 }
 
+/* Keyframe */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeInUp .5s ease forwards;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+}
+
+/* plus spécifique : cible direct par id + classe */
+#bookmark.update,
+.add input[type="submit"].update {
+    background-color: #ff9f43 !important;
+    color: #fff !important;
+    box-shadow: 0 0 10px rgba(255, 159, 67, 0.5);
+    transform: translateZ(0);
+}
+
+/* hover pour le mode update */
+#bookmark.update:hover,
+.add input[type="submit"].update:hover {
+    background-color: #ff7f00 !important;
+    transform: scale(1.05);
+}
+
 /* media query  */
 @media (maxi-width: 600px) {
     .outer-wrap {
@@ -398,42 +436,4 @@ input:focus, select:focus {
         display: flex;
         margin-bottom: 10px;
     }
-}
-
-/* Keyframe */
-@keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.card {
-    animation: fadeInUp .4s ease forwards;
-    transition: transform .3s ease, box-shadow .3s ease;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
-}
-
-/* plus spécifique : cible direct par id + classe */
-#bookmark.update,
-.add input[type="submit"].update {
-    background-color: #ff9f43 !important;
-    color: #fff !important;
-    box-shadow: 0 0 10px rgba(255, 159, 67, 0.5);
-    transform: translateZ(0);
-}
-
-/* hover pour le mode update */
-#bookmark.update:hover,
-.add input[type="submit"].update:hover {
-    background-color: #ff7f00 !important;
-    transform: scale(1.05);
 }

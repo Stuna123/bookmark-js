@@ -2,7 +2,7 @@
 
 Un projet simple et efficace permettant de gérer vos liens favoris grâce à une interface claire et dynamique.
 
-## 🚀 Fonctionnalités
+## Fonctionnalités
 
 * Ajouter un bookmark : saisissez le lien, le titre, et choisissez une catégorie (YouTube, Netflix, Prime, Crunchyroll, Other).
 * Modifier un bookmark : mettez à jour un lien ou un titre déjà enregistré.
@@ -12,21 +12,21 @@ Un projet simple et efficace permettant de gérer vos liens favoris grâce à un
 * Bouton d'accès rapide : ouvrir directement le lien enregistré.
 * Recherche YouTube : un clic pour rechercher le titre du bookmark sur YouTube.
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
 * HTML5
 * CSS3
 * JavaScript (Vanilla)
 * Firebase (Firestore) pour la gestion de la base de données en temps réel
 
-## 📂 Structure du projet
+## Structure du projet
 
 * `index.html` – Interface principale
 * `style.css` – Style du projet
 * `app.js` – Logique complète : CRUD, recherche, filtres, interaction UI
 * `firebase-config.js` – Configuration Firebase
 
-## 📡 Base de données
+## Base de données
 
 La base Firebase permet :
 
@@ -34,19 +34,19 @@ La base Firebase permet :
 * de modifier ou supprimer (CRUD),
 * de récupérer en direct les mises à jour.
 
-## 📦 Installation
+## Installation
 
 1. Clonez le repository
 2. Ajoutez votre configuration Firebase dans le fichier `firebase-config.js`
 3. Ouvrez `index.html` dans votre navigateur
 
-## 🔐 Sécurité
+## Sécurité
 
 Si vous publiez ce projet :
 
 * Gardez vos règles Firestore sécurisées
 * Ne stockez aucune clé sensible côté client
 
-## 📄 Licence
+## Licence
 
 Projet libre d'utilisation pour l'apprentissage et la démonstration.
