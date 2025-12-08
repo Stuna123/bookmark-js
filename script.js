@@ -22,6 +22,7 @@ const categorySpan = document.querySelectorAll(".category-list span");
 const cards = document.querySelector(".cards");
 const addForm = document.querySelector(".add");
 const searchInput = document.querySelector("#search");
+const linkInput = document.querySelector("#link");
 
 // le bouton principal
 const bookmarkBtn = document.querySelector("#bookmark"); 
@@ -55,6 +56,14 @@ addForm.addEventListener("submit", async (event) => {
     const title = addForm.title.value;
     const category = addForm.category.value;
 
+    // Vérification regex    
+    const urlRegex = /^(https?:\/\/)([\w.-]+\.[a-zA-Z]{2,})(\/.*)?$/;
+
+    if(!urlRegex.test(link)) {
+        alert("Please, write a valid URL, it must start with http:// or https://");
+        return;
+    }
+
     // Cas 1 : Mode ajout normal
     if (!editMode) {
         await addDoc(colRef, {
@@ -80,6 +89,7 @@ addForm.addEventListener("submit", async (event) => {
         editMode = false;
         editId = null;
         bookmarkBtn.value = "Bookmark";
+        bookmarkBtn.classList.remove("update");
     }
 
     // Réinitialiser le formulaire et recharger les cartes
@@ -209,3 +219,12 @@ searchInput.addEventListener("input", () => {
         card.style.display = title.includes(query) ? "block" : "none";
     });
 });
+
+// Examiner l'url entrer par l'utilisateur
+linkInput.addEventListener("invalid", () => {
+    linkInput.setCustomValidity("Write a valid URL like http:// or https://");
+});
+
+linkInput.addEventListener("input", () => {
+    linkInput.setCustomValidity("");
+})

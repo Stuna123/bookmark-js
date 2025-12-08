@@ -53,7 +53,7 @@ body.dark-mode {
 }
 
 body.dark-mode .card {
-    background-color: #1f1f1f;
+    background-color: #2a2a2a;
     box-shadow: 0 4px 8px rgba(255, 255, 255, 0.05);
 }
 
@@ -300,24 +300,103 @@ input:focus, select:focus {
     cursor: pointer;
 }
 
-/* media tag */
-@media (max-width: 800px) {
-    .create .add {
-        flex-direction: column;
+/* media query  */
+@media (maxi-width: 600px) {
+    .outer-wrap {
+        padding: 10px;
+    }
+
+    #theme-toggle {
+        top: 10px;
+        right: 10px;
+        width: 35px;
+        height: 35px;
+    }
+
+    .heading .subtitle {
+        font-size: 16px;
+    }
+    
+    .create {
+        padding: 15px;
+    }
+
+    .create form input, 
+    .create form select {
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .cards {
+        gap: 15px;
     }
 
     .card {
-        flex-grow: 1;
+        width: 100% !important;
+        margin: 0;
+        padding: 13px;
     }
+
+    .card .sub-information i {
+        font-size: 16px;
+    }
+
+    .category-list span {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
 }
 
-@media (max-width: 500px) {
-    .card {
-        width: 100%;
+@media (min-width: 220px) and (max-width: 320px) {
+    .heading .title {
+        font-size: 20px;
     }
 
-    .create form input, .create form select {
-        font-size: 16px;
+    .heading .sub-information {
+        font-size: 12px;
+    }
+
+    .cards {
+        display: flex;
+
+    }
+
+    .card {
+        width: 100% !important;
+        margin: 0;
+        padding: 9px;
+    }
+
+    .card .title {
+        font-size: 14px;
+        padding: 3px;
+    }
+
+    .card .sub-information {
+        display: block;
+    }
+
+
+    .create form input, 
+    .create form select {
+        font-size: 10px;
+        padding: 7px;
+    }
+
+    .create .add > #search {
+        font-size: 12px;
+    }
+
+    .category-list span {
+        font-size: 13px;
+        padding: 0px 10x;
+    }
+
+    .sub-information p > span {
+        font-size: 12px;
+        display: flex;
+        margin-bottom: 10px;
     }
 }
 
